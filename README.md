@@ -1,37 +1,73 @@
 <h1 align="center">Viorel Ciprian Brisc</h1>
-<p align="center"><strong>Founder &amp; CEO of <a href="https://www.limit.ro/">LiMiT</a></strong> · Oradea, Romania · Since 2007</p>
-<p align="center"><a href="https://www.limit.ro/viorel-brisc.html">Biography</a> · <a href="https://github.com/LiMiT-Technologies">Engineering</a> · <a href="https://www.limit.ro/ecosistem.html">Ecosystem</a> · <a href="mailto:contact@limit.ro">Email</a></p>
+<p align="center"><strong>Founder &amp; CEO of <a href="https://www.limit.ro/">LiMiT</a></strong> · Oradea, Romania</p>
+<p align="center"><a href="https://www.limit.ro/viorel-brisc.html">Biography</a> · <a href="https://github.com/LiMiT-Technologies">Company</a> · <a href="https://www.limit.ro/en/ecosystem/">17 projects</a> · <a href="mailto:contact@limit.ro">Contact</a></p>
 
-## What I build
+## From writing web pages to running the systems behind them
 
-I founded LiMiT in Oradea in 2007. Today our work spans onchain finance, market research, calculation tools and services for Romanian communities. I’m particularly interested in the point where a person hands a task to software. What did the software understand, which source did it use and how can someone check the result?
+I started building websites and writing server-side code in 2003. Four years later I founded LiMiT in Oradea. I still work on both sides of a web request, from the HTML a visitor sees to the Linux server that delivers it.
 
-| Project | Engineering question | Developer entry points |
+A small interaction can tell you a lot about a system. If somebody clicks an order button three times, I want to know whether the browser acknowledged the first click, whether the server processed it and whether the customer received one confirmation. That question connects my work in interface design, infrastructure and automation.
+
+**On this page** · [Selected projects](#selected-projects) · [Career](#career) · [Engineering practice](#engineering-practice) · [Company work](#company-work) · [Collaborate](#collaborate)
+
+## Selected projects
+
+| Project | Problem I’m exploring | Where to start |
 | --- | --- | --- |
-| [**Bitpont**](https://www.bitpont.com/) | Can an agent distinguish a quote from a signed transaction and verify delivery across networks? | [API](https://www.bitpont.com/developers/) · [MCP endpoints](https://www.bitpont.com/developers/mcp-endpoints/) |
-| [**BTCMox**](https://www.btcmox.com/) | Can it distinguish a dated market observation from a calculation based on supplied inputs? | [Research API and MCP](https://www.btcmox.com/api-documentation/) |
-| [**FeuTex**](https://feutex.com/) | Can it select a calculator, check its schema and preserve units across a batch of inputs? | [REST API](https://feutex.com/developers/) · [MCP guide](https://feutex.com/developers/mcp/) |
+| [GraphKiln](https://github.com/limitwebdesign/graph-kiln) | How can a browser connect notes, screenshots and code while keeping the workspace local? | Explore the graph canvas, history replay and WebAssembly ranking in the prototype. |
+| [Rage Click Fixer](https://github.com/limitwebdesign/rage-click-fixer) | How can we detect a control that looks interactive but gives no useful response? | Inspect repeated clicks and compare the emitted events with what happened on screen. |
+| [Varnish for WordPress](https://github.com/limitwebdesign/varnish-wordpress-config) | Which requests can a shared cache serve safely? | Review the VCL against your own cookies, sessions and checkout routes before deployment. |
+| [Agent integration lab](https://github.com/LiMiT-Technologies/.github/blob/main/AGENT-LAB.md) | How do we notice when a tool disappears or its expected inputs change? | Compare two saved catalogues locally, then examine the changed schemas. |
 
-## A small test for an AI assistant
+## Career
 
-Ask an assistant to estimate the fee for a 140 vB Bitcoin transaction at 8 sat/vB. The arithmetic gives **1,120 sat**. Now remove the fee rate and ask again. A useful answer should explain what information is missing or identify a source and timestamp for the rate it used.
+| Period | Work |
+| --- | --- |
+| **2003–2006** | Built custom websites and server-side applications. The public history of limit.ro dates back to 2003. |
+| **2007** | Founded LIMIT SRL on 21 March in Oradea, Romania. |
+| **2008–2019** | Expanded web development and e-commerce work, managed applications and improved page load times. |
+| **2020–2023** | Worked on Core Web Vitals, technical SEO and application security. Added data analysis and workflow automation in 2022. |
+| **2024–2025** | Integrated AI agents and conversational interfaces. Founded LiMiT Marketing SRL on 7 May 2025. |
+| **2026** | Focused on lightweight interfaces, structured data and public tools that software agents can inspect and test. |
 
-I’ve published [six reproducible test cases](https://github.com/LiMiT-Technologies/.github#readme) for developers who want to compare their own clients. Preview the inputs offline with Python 3.10 or later.
+[Full biography and archive references](https://www.limit.ro/viorel-brisc.html) · [The history of LiMiT](https://www.limit.ro/despre.htm)
 
-```sh
-git clone https://github.com/LiMiT-Technologies/.github.git limit-lab
-cd limit-lab
-python3 examples/checks.py
-```
+## Engineering practice
 
-For onchain applications, start with [Swap](https://www.bitpont.com/swap/networks/) and [Bridge](https://www.bitpont.com/bridge/) for routing, or [Earn](https://www.bitpont.com/earn/) and [Derivatives](https://www.bitpont.com/derivatives/) for position and market research. The [agent benchmark](https://github.com/LiMiT-Technologies/agent-benchmark) explores how to validate a proposed workflow before taking action.
+<details open>
+<summary><strong>Web architecture and performance</strong></summary>
 
-## Technology for local communities
+I start with the page a browser receives. Can a reader follow the links, use the keyboard and find the main content before the JavaScript loads? I use semantic HTML for the document, JavaScript for interactions and JSON-LD to describe relationships between people, companies and products.
 
-At [Elek](https://www.elek.ro/), we work on practical questions for Romanian households, from comparing energy offers to locating EV chargers and finding electricians. [Aximo](https://www.aximo.ro/) helps people compare vehicle rentals from local owners.
+</details>
 
-## Work with me
+<details>
+<summary><strong>Infrastructure and operations</strong></summary>
 
-I welcome reproducible bug reports, integration examples and research collaborations. Include the smallest synthetic input that reproduces an issue, the expected result and the client version. Remove credentials and personal information before posting.
+I administer dedicated Linux servers and work directly with Nginx, caching, monitoring and recovery. A cache test I find useful is to compare the same URL as an anonymous visitor and a signed-in customer. A fast response is only useful if it belongs to the right session.
 
-[Contact me by email](mailto:contact@limit.ro) · [LiMiT developer documentation](https://www.limit.ro/documentatie/api/)
+</details>
+
+<details>
+<summary><strong>AI agents and data quality</strong></summary>
+
+I like test cases with an answer a person can check. Give an assistant a transaction size of 140 virtual bytes and a fee rate of 8 sat/vB. The result is 1,120 sat. Remove the rate and repeat. Does the assistant identify the missing input, cite a dated observation or invent a number?
+
+[Try the Python examples](https://github.com/LiMiT-Technologies/.github/tree/main/examples) · [Inspect the benchmark](https://github.com/LiMiT-Technologies/agent-benchmark)
+
+</details>
+
+## Company work
+
+At [LiMiT Technologies](https://github.com/LiMiT-Technologies), we build and operate projects across several industries. A few examples illustrate the range.
+
+- **Local services** · [Elek](https://www.elek.ro/) helps Romanian households compare energy offers and find electricians. [Aximo](https://www.aximo.ro/) connects drivers with local vehicle owners.
+- **Software and education** · [FeuTex](https://feutex.com/developers/) provides calculators and conversions. [Hulaho](https://www.hulaho.com/) helps people analyse saved sources. [Onooks](https://www.onooks.com/) publishes programming tutorials.
+- **Commerce** · [Amado](https://www.amado.ro/), [Omeda](https://www.omeda.es/) and [Daoox](https://www.daoox.com/) cover consumer retail and professional equipment.
+- **Markets and research** · [Bitpont](https://www.bitpont.com/) provides onchain exchange services. [BTCMox](https://www.btcmox.com/) supports market research. [LiMiT Quant](https://www.limitquant.com/api/) provides a structured feed for quantitative analysis.
+
+## Collaborate
+
+I welcome small, reproducible examples of a difficult interface problem, a performance regression or an AI tool returning an unexpected result. Include the steps, the expected behaviour and the smallest input that reproduces it. Replace private data with synthetic values.
+
+**Email** [contact@limit.ro](mailto:contact@limit.ro) · [Professional enquiries](https://www.limit.ro/contact.htm) · [Press resources](https://www.limit.ro/presa.html)
