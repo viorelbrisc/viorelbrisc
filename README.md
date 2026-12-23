@@ -14,11 +14,11 @@ A small interaction can tell you a lot about a system. If somebody clicks an ord
 
 | Project | Problem I’m exploring | Where to start |
 | --- | --- | --- |
-| [Local Data Workbench](https://github.com/limitwebdesign/local-data-workbench) | Can a developer inspect JSON and CSV without uploading a file? | [Download the ZIP](https://github.com/limitwebdesign/local-data-workbench/archive/refs/heads/main.zip), open index.html and try the built-in examples. |
-| [Markdown Path Check](https://github.com/limitwebdesign/markdown-path-check) | Which relative links will break after a documentation move? | Scan a folder and inspect the file and line numbers. |
-| [GraphKiln](https://github.com/limitwebdesign/graph-kiln) | How can a browser connect notes, screenshots and code while keeping the workspace local? | Explore the graph canvas, history replay and WebAssembly ranking in the prototype. |
-| [Rage Click Fixer](https://github.com/limitwebdesign/rage-click-fixer) | How can we detect a control that looks interactive but gives no useful response? | Inspect repeated clicks and compare the emitted events with what happened on screen. |
-| [Varnish for WordPress](https://github.com/limitwebdesign/varnish-wordpress-config) | Which requests can a shared cache serve safely? | Review the VCL against your own cookies, sessions and checkout routes before deployment. |
+| [Local Data Workbench](https://github.com/viorelbrisc/local-data-workbench) | Can a developer inspect JSON and CSV without uploading a file? | [Download the ZIP](https://github.com/viorelbrisc/local-data-workbench/archive/refs/heads/main.zip), open index.html and try the built-in examples. |
+| [Markdown Path Check](https://github.com/viorelbrisc/markdown-path-check) | Which relative links will break after a documentation move? | Scan a folder and inspect the file and line numbers. |
+| [GraphKiln](https://github.com/viorelbrisc/graph-kiln) | How can a browser connect notes, screenshots and code while keeping the workspace local? | Explore the graph canvas, history replay and WebAssembly ranking in the prototype. |
+| [Rage Click Fixer](https://github.com/viorelbrisc/rage-click-fixer) | How can we detect a control that looks interactive but gives no useful response? | Inspect repeated clicks and compare the emitted events with what happened on screen. |
+| [Varnish for WordPress](https://github.com/viorelbrisc/varnish-wordpress-config) | Which requests can a shared cache serve safely? | Review the VCL against your own cookies, sessions and checkout routes before deployment. |
 | [Agent integration lab](https://github.com/LiMiT-Technologies/.github/blob/main/AGENT-LAB.md) | How do we notice when a tool disappears or its expected inputs change? | Compare two saved catalogues locally, then examine the changed schemas. |
 
 **For multilingual sites** · Run [Locale Check](https://github.com/LiMiT-Technologies/locale-check) on translation files before building, then [HTML Preflight](https://github.com/LiMiT-Technologies/html-preflight) on the generated pages.
